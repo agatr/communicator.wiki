@@ -1,0 +1,1 @@
+* **Making both parts of program send and receive** (multithreaded communicator with single client)
